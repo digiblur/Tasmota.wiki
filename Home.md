@@ -6,3 +6,4 @@
 - Sonoff iFan02
 - Tuya Dimmers, Martin Jerry Dimmer
 - LED Light Strips
+- [Smart Bulbs & Lighting] (https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
