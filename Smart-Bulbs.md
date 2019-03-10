@@ -4,7 +4,7 @@ Configure the Device Module and run the following on the Tasmota console:
 `SetOption17 1` - This enables decimal colors
 
 ```yaml
-# Example configuration.yaml entry
+# Example configuration.yaml entry - change all light1 topics to the topic of your device
 light:
   - platform: mqtt
     name: "Light 1"
@@ -47,7 +47,7 @@ Configure the Device Module and run the following on the Tasmota console:
 `SetOption17 1` - This enables decimal colors
 
 ```yaml
-# Example configuration.yaml entry
+# Example configuration.yaml entry - change all light1 topics to the topic of your device
 light:
   - platform: mqtt
     name: "Light 1"
