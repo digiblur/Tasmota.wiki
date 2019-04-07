@@ -1,4 +1,42 @@
-Utilize the latest digiDim bin file to always report the state of the light and dimming/color levels in HA.
+#### RGB Lights (3 channel lights)
+
+Configure the Device Module and run the following on the Tasmota console:
+`SetOption17 1` - Enable decimal colors
+`SetOption59 1` - Enable tele topic reporting after a light state change
+
+```yaml
+# Example configuration.yaml entry - change all light1 topics to the topic of your device (case sensitive!)
+light:
+  - platform: mqtt
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
+    brightness_scale: 100
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
+    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
+    effect_value_template: "{{value_json.Scheme}}"
+    effect_list:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    qos: 1
+    retain: false
+```
 
 #### RGBW Lights (4 channel lights)
 
@@ -7,6 +45,8 @@ Configure the Device Module and run the following on the Tasmota console:
 `SetOption59 1` - Enable tele topic reporting after a light state change
 
 ```yaml
+# Example configuration.yaml entry - change all light1 topics to the topic of your device (case sensitive!)
+light:
   - platform: mqtt
     name: "Light1"
     command_topic: "cmnd/Light1/POWER"
