@@ -1,8 +1,8 @@
 #### RGB Lights (3 channel lights)
 
-Configure the Device Module and run the following on the Tasmota console:
-`SetOption17 1` - Enable decimal colors
-`SetOption59 1` - Enable tele topic reporting after a light state change
+Configure the Device Module and run the following on the Tasmota console:  
+`SetOption17 1` - Enable decimal colors  
+`SetOption59 1` - Enable tele topic reporting after a light state change  
 
 ```yaml
 # Example configuration.yaml entry - change all light1 topics to the topic of your device (case sensitive!)
@@ -40,8 +40,8 @@ light:
 
 #### RGBW Lights (4 channel lights)
 
-Configure the Device Module and run the following on the Tasmota console:
-`SetOption17 1` - Enable decimal colors
+Configure the Device Module and run the following on the Tasmota console:  
+`SetOption17 1` - Enable decimal colors  
 `SetOption59 1` - Enable tele topic reporting after a light state change
 
 ```yaml
@@ -84,8 +84,8 @@ light:
 
 #### RGBWW Lights (5 channel lights)
 
-Configure the Device Module and run the following on the Tasmota console:
-`SetOption17 1` - This enables decimal colors
+Configure the Device Module and run the following on the Tasmota console:  
+`SetOption17 1` - This enables decimal colors  
 `SetOption59 1` - Enable tele topic reporting after a light state change
 
 ```yaml
@@ -127,8 +127,8 @@ light:
 
 #### CWWW Lights (2 channel lights)
 
-Configure the Device Module and run the following on the Tasmota console:
-`SetOption17 1` - This enables decimal colors
+Configure the Device Module and run the following on the Tasmota console:  
+`SetOption17 1` - This enables decimal colors  
 `SetOption59 1` - Enable tele topic reporting after a light state change
 
 ```yaml
