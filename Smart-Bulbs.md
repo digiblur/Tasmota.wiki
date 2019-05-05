@@ -48,25 +48,25 @@ Configure the Device Module and run the following on the Tasmota console:
 # Example configuration.yaml entry - change all light1 topics to the topic of your device (case sensitive!)
 light:
   - platform: mqtt
-    name: "Light1"
-    command_topic: "cmnd/Light1/POWER"
-    state_topic: "stat/Light1/RESULT"
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/Light1/LWT"
-    brightness_command_topic: "cmnd/Light1/Dimmer"
-    brightness_state_topic: "stat/Light1/RESULT"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
-    white_value_state_topic: "stat/Light1/RESULT"
-    white_value_command_topic: "cmnd/Light1/white"
+    white_value_state_topic: "tele/light1/STATE"
+    white_value_command_topic: "cmnd/light1/white"
     white_value_scale: 100
     white_value_template: "{{ value_json.Channel[3] }}"
-    rgb_command_topic: "cmnd/Light1/Color2"
-    rgb_state_topic: "stat/Light1/RESULT"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
-    effect_command_topic: "cmnd/Light1/Scheme"
-    effect_state_topic: "stat/Light1/RESULT"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
@@ -79,7 +79,7 @@ light:
     payload_available: "Online"
     payload_not_available: "Offline"
     qos: 1
-    retain: false
+    retain: false      
 ```
 
 #### RGBWW Lights (5 channel lights)
