@@ -7,4 +7,5 @@
 - Tuya Dimmers, Martin Jerry Dimmer
 - [Smart Bulbs & Lighting](https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
 
-
+## Tips and Tricks
+- [MQTT Retains and Power States](https://github.com/digiblur/Sonoff-Tasmota/wiki/MQTT-Retains-and-Power-States)
