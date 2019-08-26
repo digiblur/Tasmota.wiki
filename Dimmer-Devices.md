@@ -1,5 +1,5 @@
 
-## Sample Configuration YAML Code (replace the topic with your unique topic)
+### Dimmer using the digiDIM firmware
 
 ```yaml
 - platform: mqtt
