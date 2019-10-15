@@ -14,7 +14,6 @@ switch:
     payload_off: "OFF"
     payload_available: "Online"
     payload_not_available: "Offline"
-    retain: false
 ```
 
 Use POWER1, POWER2, etc when you are using a switch with more than one relay (if SetOption26 is on you will also use POWER1 even if only one relay exists)
