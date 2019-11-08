@@ -2,7 +2,7 @@
 ## Device Configurations
 - [Sonoff Basic, Smart Plugs, Shelly1](https://github.com/digiblur/Sonoff-Tasmota/wiki/Single-Relay-Devices)
 - [Sonoff Dual, T1 (2 button), Shelly2](https://github.com/digiblur/Sonoff-Tasmota/wiki/Multi-Relay-Devices)
-- Sonoff POW, S31, Teckin Plugs (Power Monitoring)
+- [Sonoff POW, S31, Teckin Plugs (Power Monitoring)](https://github.com/digiblur/Sonoff-Tasmota/wiki/Sonoff-POW,-S31,-Teckin-Plugs-(Power-Monitoring))
 - [Sonoff iFan0x](https://github.com/digiblur/Sonoff-Tasmota/wiki/Fan-Devices)
 - [Tuya Dimmers, Martin Jerry Dimmer](https://github.com/digiblur/Sonoff-Tasmota/wiki/Dimmer-Devices)
 - [Smart Bulbs & Lighting](https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
