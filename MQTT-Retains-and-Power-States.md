@@ -12,4 +12,9 @@ To ensure Home Assistant has the latest power state(s), dimmer states, etc from 
       data:
         topic: "cmnd/sonoffs/backlog"
         payload: "power1 ;power2 ;power3 ;power4 ;power5; dimmer; state "
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/tasmotas/backlog"
+        payload: "power1 ;power2 ;power3 ;power4 ;power5; dimmer; state "
+
 ```
