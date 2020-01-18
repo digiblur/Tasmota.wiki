@@ -6,6 +6,7 @@
 - [Sonoff iFan0x](https://github.com/digiblur/Sonoff-Tasmota/wiki/Fan-Devices)
 - [Tuya Dimmers, Martin Jerry Dimmer](https://github.com/digiblur/Sonoff-Tasmota/wiki/Dimmer-Devices)
 - [Smart Bulbs & Lighting](https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
+- [Scene Controller](https://pi.buckyfan.net/wi-fi-scene-controller/)
 
 ## Tips and Tricks
 - [MQTT Retains and Power States](https://github.com/digiblur/Sonoff-Tasmota/wiki/MQTT-Retains-and-Power-States)
