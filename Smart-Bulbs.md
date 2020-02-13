@@ -16,7 +16,7 @@ light:
     brightness_command_topic: "cmnd/light1/Dimmer"
     brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    on_command_type: "brightness"
+    on_command_type: "last"
     brightness_value_template: "{{value_json.Dimmer}}"
     rgb_command_topic: "cmnd/light1/Color2"
     rgb_state_topic: "tele/light1/STATE"
@@ -56,7 +56,7 @@ light:
     brightness_command_topic: "cmnd/light1/Dimmer"
     brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    on_command_type: "brightness"
+    on_command_type: "last"
     brightness_value_template: "{{value_json.Dimmer}}"
     white_value_state_topic: "tele/light1/STATE"
     white_value_command_topic: "cmnd/light1/white"
@@ -100,7 +100,7 @@ light:
     brightness_command_topic: "cmnd/light1/Dimmer"
     brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    on_command_type: "brightness"
+    on_command_type: "last"
     brightness_value_template: "{{value_json.Dimmer}}"
     color_temp_command_topic: "cmnd/light1/CT"
     color_temp_state_topic: "tele/light1/STATE"
@@ -143,7 +143,7 @@ light:
     brightness_command_topic: "cmnd/light1/Dimmer"
     brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    on_command_type: "brightness"
+    on_command_type: "last"
     brightness_value_template: "{{value_json.Dimmer}}"
     color_temp_command_topic: "cmnd/light1/CT"
     color_temp_state_topic: "tele/light1/STATE"
