@@ -10,3 +10,6 @@
 
 ## Tips and Tricks
 - [MQTT Retains and Power States](https://github.com/digiblur/Sonoff-Tasmota/wiki/MQTT-Retains-and-Power-States)
+
+## Other
+- [Generic Linux Install of Home Assistant](https://github.com/digiblur/Tasmota/wiki/Generic-Linux-Home-Assistant-Install)
