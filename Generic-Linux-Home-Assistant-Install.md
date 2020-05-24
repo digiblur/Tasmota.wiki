@@ -28,7 +28,7 @@ curl -fsSL get.docker.com | sh
 The following script will then install Home Assistant on a variety of operating systems and machine types.	
 
 ```bash	
-curl -sL "https://raw.githubusercontent.com/home-assistant/supervised-installer/master/installer.sh" | bash -s	
+curl -sL "https://raw.githubusercontent.com/home-assistant/supervised-installer/c674830d8ddc6af9d618755a7995af939dd73fde/installer.sh" | bash -s 	
 ```	
 
 Some installation types require flags to identify the computer type, for example, when using a Raspberry Pi 4, the flag `-- -m raspberrypi4` is required. The install script would then look like this:	
