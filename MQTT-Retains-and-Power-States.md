@@ -2,7 +2,7 @@
 
 To ensure Home Assistant has the latest power state(s), dimmer states, etc from your Tasmota devices, add the automation below to your automation.yaml file.  If you have changed the default GroupTopic from the default of "sonoffs" on any of your devices you will need to publish to any additional or changed GroupTopics.  This automation cause all of the devices to report their relay states at any Home Assistant restart.  
 
-NOTE: If you are using Autodiscovery SetOption19 you will need to reverse the topics below to `tasmotas/cmnd/backlog' and 'sonoffs/cmnd/backlog'
+Issuing a "PowerRetain 1" command on the Tasmota console is also recommended.  See this video for more information: https://youtu.be/dbSw6VkI-x4 (MQTT Retained Messages - The Love Hate Relationship)
 
 ```yaml
 - alias: "Tasmota State on HA Restart"
