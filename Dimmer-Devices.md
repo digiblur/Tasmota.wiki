@@ -8,7 +8,7 @@ Run the following on the Tasmota console:
 - platform: mqtt
   name: "Sink Light"
   state_topic: "tele/SinkDimmer/STATE"
-  value_template: "{{ value_json.POWER }}"
+  state_value_template: "{{ value_json.POWER }}"
   command_topic: "cmnd/SinkDimmer/POWER"
   availability_topic: "tele/SinkDimmer/LWT"
   brightness_state_topic: "tele/SinkDimmer/STATE"
