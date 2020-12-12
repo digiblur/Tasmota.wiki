@@ -50,4 +50,4 @@ In this example, "Switch6" is the difference.  If there are no additional button
 
 ![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newd_button_assigned.PNG)
 
-Last but not least, change the Template Name to a proper name and it might not be a bad idea to use the Backup Configuration option in Tasmota.
+Last but not least, change the Template Name to a proper name, and issue a `SetOption0 1` command on the console to turn power state saves back on.  It is also recommended to use the Backup Configuration option in Tasmota.
