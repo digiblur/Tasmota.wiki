@@ -7,7 +7,7 @@
 - [Tuya Dimmers, Martin Jerry Dimmer](https://github.com/digiblur/Sonoff-Tasmota/wiki/Dimmer-Devices)
 - [Smart Bulbs & Lighting](https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
 - [8 Button Scene Controller](https://www.digiblur.com/2020/02/wifi-scene-controller-with-mqtt.html)
-- [Fan/Dimmer Controller](https://www.digiblur.com/2020/07/the-tasmota-fan-controller-ive-been.html)
+- [Treatlife DS03 Fan/Dimmer Controller](https://www.digiblur.com/2020/07/the-tasmota-fan-controller-ive-been.html)
 - [Sonoff Zigbee Bridge](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html)
 
 ## Tips and Tricks
