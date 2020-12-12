@@ -6,11 +6,14 @@
 - [Sonoff iFan0x](https://github.com/digiblur/Sonoff-Tasmota/wiki/Fan-Devices)
 - [Tuya Dimmers, Martin Jerry Dimmer](https://github.com/digiblur/Sonoff-Tasmota/wiki/Dimmer-Devices)
 - [Smart Bulbs & Lighting](https://github.com/digiblur/Sonoff-Tasmota/wiki/Smart-Bulbs)
-- [Scene Controller](https://pi.buckyfan.net/wi-fi-scene-controller/)
+- [8 Button Scene Controller](https://www.digiblur.com/2020/02/wifi-scene-controller-with-mqtt.html)
+- [Fan/Dimmer Controller](https://www.digiblur.com/2020/07/the-tasmota-fan-controller-ive-been.html)
+- [Sonoff Zigbee Bridge](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html)
 
 ## Tips and Tricks
 - [New Device Procedures](https://github.com/digiblur/Tasmota/wiki/New-Device-Procedures)
 - [MQTT Retains and Power States](https://github.com/digiblur/Sonoff-Tasmota/wiki/MQTT-Retains-and-Power-States)
+- [Upgrade Shelly Devices with only a Web Browser](https://www.digiblur.com/2020/08/shelly-plug-us-with-power-monitoring.html)
 
 ## Other
 - [Generic Linux Install of Home Assistant](https://github.com/digiblur/Tasmota/wiki/Generic-Linux-Home-Assistant-Install)
