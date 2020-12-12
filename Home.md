@@ -9,6 +9,7 @@
 - [Scene Controller](https://pi.buckyfan.net/wi-fi-scene-controller/)
 
 ## Tips and Tricks
+- [New Device Procedures](https://github.com/digiblur/Tasmota/wiki/New-Device-Procedures)
 - [MQTT Retains and Power States](https://github.com/digiblur/Sonoff-Tasmota/wiki/MQTT-Retains-and-Power-States)
 
 ## Other
