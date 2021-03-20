@@ -38,16 +38,14 @@ If the device does not have any inputs such as buttons, switches, etc. this proc
 
 ![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newd_switch_assign.PNG)
 
-In most cases, all the remaining GPIO pins can be filled with a switch<x> to complete the next process in one step.  Click Save and return to the Tasmota console log once the device reboots.  On the console enter the command "status 8" and press enter.  Type in another "status 8" command but do not press enter at this time.  
+In most cases, all the remaining GPIO pins can be filled with a switch<x> to complete the next process in one step.  Click Save and return to the Tasmota console log once the device reboots.  On the console enter the command "so114 1" and press enter.  This will decouple the switches from the relays and then pass the button number and action out to the console.  
 
-![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newd_status8.PNG)
+Toggle or hold down the button on the device. The console should show exactly which switch<x> was triggered by your button press.  Super easy!
 
-Toggle or hold down the button on the device and continue to hold it.  Press enter to process the "status 8" command and let go of the button. Look for the two status 8 responses, the one before the button was pressed and the one while the button was being pressed.  Compare the Switch<x> ON/OFF responses between the two lines.  The one that is different will be your switch/button number!  
+![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newdevice_so114.png)
 
-![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newd_switch_compare.PNG)
-
-In this example, "Switch6" is the difference.  If there are no additional buttons to find on the device, return to the configure template screen.  Unassign all the switches, except for Switch<x> you found and change it to Button 1. NOTE: If your button was showing OFF at idle and ON while being pressed, it is important to set the button as "Button_i" to invert the button.  There aren't many devices like this but if it is not done correctly it will factory default after 40 seconds if the incorrect button type is selected as Tasmota will assume you holding down button1 to factory default the device.
+In this example, "Switch2" shows a TOGGLE, this is due to the press then depress of the button.  If there are no additional buttons to find on the device, return to the configure template screen.  Unassign all the switches, except for Switch<x> you found and change it to Button 1. At this point, it is suggested to take a screenshot of your template configuration for backup purposes.
 
 ![](https://raw.githubusercontent.com/digiblur/Tasmota/development/generic/newd_button_assigned.PNG)
 
-Last but not least, change the Template Name to a proper name, and issue a `SetOption0 1` command on the console to turn power state saves back on.  It is also recommended to use the Backup Configuration option in Tasmota.
+Last but not least, change the Template Name to a proper name, and issue a `SetOption0 1` and `SetOption114 0` command on the console to turn power state saves back on attach the switch/buttons to the relays.  It is also recommended to use the Backup Configuration option in Tasmota.
