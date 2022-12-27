@@ -1,4 +1,8 @@
 
+## UPDATE December 01, 2022 - All content moving to https://digiblur.com
+## UPDATE December 01, 2022 - All content moving to https://digiblur.com
+## UPDATE December 01, 2022 - All content moving to https://digiblur.com
+
 ## Device Configurations
 - [Sonoff Basic, Smart Plugs, Shelly1](https://github.com/digiblur/Sonoff-Tasmota/wiki/Single-Relay-Devices)
 - [Sonoff Dual, T1 (2 button), Shelly2](https://github.com/digiblur/Sonoff-Tasmota/wiki/Multi-Relay-Devices)
